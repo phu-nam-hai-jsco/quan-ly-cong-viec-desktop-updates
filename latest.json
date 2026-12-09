@@ -1,11 +1,11 @@
 {
-  "version": "3.10.1",
+  "version": "3.10.3",
   "notes": "Mô tả cập nhật",
-  "pub_date": "2026-12-03T10:07:47Z",
+  "pub_date": "2026-12-09T11:01:18Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOHBRWlk1Y1Y2RG1hL0FxUGVSNHJiNnh1dndCOGE1V2pBWVhkQ01NT2FyclYrOVBoUldGWTdVR2tmUUJwUys2RlhLOU1BYmpuN1JldGNqK1VVaVpiNWUxZENyMjhvdkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkyNDYyCWZpbGU6UXXhuqNuIEzDvSBDw7RuZyBWaeG7h2NfMy4xMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjozLjEwLjEKUDd3TEQ1d2VmR3dFRG9zTXdQN2JEMVZ5L2duc1BhRzFCbzJzdndNZldWSGdlRGdORXh3SXByL3FnbFRmK0o3NUVQdFNZeEhuTGN0S3VvejVHQStyQVE9PQo=",
-      "url": "https://github.com/phu-nam-hai-jsco/quan-ly-cong-viec-desktop-updates/releases/download/3.10.1/work-management_3.10.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOHBRWlk1Y1Y2RHNYdlAza2x3OUhoRk5xUjAvS0FHTUVORGVhZVB0KzNnNStzQjBtSUpWQzFuTWp2YkRBUGJJdTdISlQzRlBkbTZIZlZZcWs3K1JGS0RkMmc3QkNzV0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE0MDc0CWZpbGU6UXXhuqNuIEzDvSBDw7RuZyBWaeG7h2NfMy4xMC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjozLjEwLjMKUmNreTlIc04xd0J3eVUxeVVRbW5zMjF0NUZQTlFIa2FXYlMxSkQ1WHFxajlUVGdyRTZ6TXcrUmtmbEF0SG5QbmN2QjEzOFFmUE5xN2Nma3FMRzlEQ1E9PQo=",
+      "url": "https://github.com/phu-nam-hai-jsco/quan-ly-cong-viec-desktop-updates/releases/download/3.10.3/work-management_3.10.3_x64-setup.exe"
     }
   }
 }
