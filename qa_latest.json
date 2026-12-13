@@ -1,11 +1,11 @@
 {
-  "version": "3.10.3-beta",
+  "version": "3.11.0-beta",
   "notes": "Mô tả cập nhật",
-  "pub_date": "2026-12-09T10:27:36Z",
+  "pub_date": "2026-12-13T08:24:36Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOHBRWlk1Y1Y2RG9lL2JEbTV4SFBrQ2RFN3dFOGN2VDNseVh4STBCOG0yTHNWM0NuKzZqNXZyV2t0Zld6TjBrV01UNlA1Rlg1MzdKTGVCNytiK2xnWmxEVTIrQmY4MVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODEyMDUxCWZpbGU6UXXhuqNuIEzDvSBDw7RuZyBWaeG7h2MgQmV0YV8zLjEwLjMtYmV0YV94NjQtc2V0dXAuZXhlCXZlcnNpb246My4xMC4zLWJldGEKMHpNUFlrZVhQa05Cc290OW5kYjZvRWNIRDVyaC8zSkZ5M2hmT2JLdmg3Q1l4YVBBYkxDNnNSeFVCaFlVUTNTSHhJTEEvMjJFWjdpdkIvVGxjOXNsQVE9PQo=",
-      "url": "https://github.com/phu-nam-hai-jsco/quan-ly-cong-viec-desktop-updates/releases/download/3.10.3-beta/work-management_3.10.3-beta_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOHBRWlk1Y1Y2RHJUWWExQmtSM3BRZ01BYTJlS1E3czFwemRuaUx0UzBzVmFJdDUzT2NVMEVIWGgrR2hKTU9XRzhiTmY4ZnVCajZEVHNVb2U3WG9TempWUnBmSFNIaHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUwMjcxCWZpbGU6UXXhuqNuIEzDvSBDw7RuZyBWaeG7h2MgQmV0YV8zLjExLjAtYmV0YV94NjQtc2V0dXAuZXhlCXZlcnNpb246My4xMS4wLWJldGEKRnRPL3c4SWZYZ0JkZHdITVExdFM2b1dITFc2bWRMOWUvbWZ5RU9NWjhYSStqckVobExzaFZlQ2hxUUNoamJnVlZnYjJkTXFhTi9ranRxZzBha2JJQ0E9PQo=",
+      "url": "https://github.com/phu-nam-hai-jsco/quan-ly-cong-viec-desktop-updates/releases/download/3.11.0-beta/work-management_3.11.0-beta_x64-setup.exe"
     }
   }
 }
